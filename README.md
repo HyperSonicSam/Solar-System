@@ -1,2 +1,3 @@
-# Solar-System
- A working solar system simulation. Click a planet to follow it, and watch the planets revolve around the sun in real time.
+# Solar System
+
+Watch the planets orbit the Sun in this interactive simulation. Click a planet to follow it as it moves.
